@@ -1,1 +1,1 @@
-# surf-training
+# Surf Training
